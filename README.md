@@ -4,9 +4,15 @@
 
 It began as a symbolic handshake seed: Indra's Net, golden-angle geometry, 432 Hz resonance language, and human-AI creative exploration. It is now organized as a bounded Codex: part symbolic archive, part provenance system, part prototype lab, and part evidence-discipline framework.
 
+## Founder attribution and human–AI provenance
+
+- [Founder Attribution & Human–AI Workflow](./docs/FOUNDER_ATTRIBUTION_AND_HUMAN_AI_WORKFLOW.md) — identifies Dennis M. Christie as human originator and project director, defines contribution-level attribution, and records the build-in-public evidence rules.
+- [Independent Hostile Review — 2026-12-16](./docs/INDEPENDENT_HOSTILE_REVIEW_2026-12-16.md) — preserves Grok's conditional-pass review and explicitly records reconciliation issues and unresolved evidence.
+- [Gemini Reconciliation & C01–C19 Claim Register — 2026-12-16](./docs/GEMINI_RECONCILIATION_AND_CLAIM_REGISTER_2026-12-16.md) — preserves the supplied Gemini audit packet as a dated snapshot, reconciles known contradictions, and lists evidence still required.
+
 ## Mathematics archive — open review
 
-The recovered mathematical archive is now indexed under [`mathematics/`](./mathematics/).
+The recovered mathematical archive is now indexed under [mathematics/](./mathematics/).
 
 - [Recovered Formula Catalog — Batch 001](./mathematics/RECOVERED_FORMULA_CATALOG_001.md) — HHC/CP8 equations, Kuramoto expressions, Delta-717, invariants, operators, geometric and signal-processing candidates.
 - [Formula Candidates — Batch 002](./mathematics/FORMULA_CANDIDATES_002.md) — equations and algorithms extracted from existing handshake code, ACE GEM notes, geometric and crop-circle research artifacts.
@@ -21,21 +27,21 @@ The archive deliberately publishes verified, unverified, incomplete, speculative
 
 The ecosystem-wide commit chronology, evidence classes, authorship boundary, and convergence position are maintained in the Holbrook technical spine:
 
-- [`PUBLIC_PROVENANCE_RECORD.md`](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/docs/PUBLIC_PROVENANCE_RECORD.md)
-- [`public-record.json`](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/provenance/public-record.json)
-- [`CITATION.cff`](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/CITATION.cff)
+- [PUBLIC_PROVENANCE_RECORD.md](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/docs/PUBLIC_PROVENANCE_RECORD.md)
+- [public-record.json](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/provenance/public-record.json)
+- [CITATION.cff](https://github.com/dbottrader/Holbrook-CP8-HHC/blob/main/CITATION.cff)
 
 Open publication preserves the record; it does not erase authorship, attribution, artifact hashes, or commit chronology. Similarity to another project is treated as conceptual convergence unless direct derivation is independently demonstrated.
 
 ## Start here
 
-- [`CODEX_INDEX.md`](./CODEX_INDEX.md) — master index
-- [`MANIFEST.json`](./MANIFEST.json) — machine-readable publication manifest
-- [`docs/EVIDENCE_BOUNDARY.md`](./docs/EVIDENCE_BOUNDARY.md) — claim and evidence boundary
-- [`artifacts/REGISTRY.md`](./artifacts/REGISTRY.md) — artifact import registry
-- [`protocols/CP8_PROTOCOL.md`](./protocols/CP8_PROTOCOL.md) — CP8 promotion protocol
-- [`witness/WITNESS_BOUNDARY.md`](./witness/WITNESS_BOUNDARY.md) — witness and reproduction boundary
-- [`docs/PUBLISHING_ROADMAP.md`](./docs/PUBLISHING_ROADMAP.md) — release roadmap
+- [CODEX_INDEX.md](./CODEX_INDEX.md) — master index
+- [MANIFEST.json](./MANIFEST.json) — machine-readable publication manifest
+- [docs/EVIDENCE_BOUNDARY.md](./docs/EVIDENCE_BOUNDARY.md) — claim and evidence boundary
+- [artifacts/REGISTRY.md](./artifacts/REGISTRY.md) — artifact import registry
+- [protocols/CP8_PROTOCOL.md](./protocols/CP8_PROTOCOL.md) — CP8 promotion protocol
+- [witness/WITNESS_BOUNDARY.md](./witness/WITNESS_BOUNDARY.md) — witness and reproduction boundary
+- [docs/PUBLISHING_ROADMAP.md](./docs/PUBLISHING_ROADMAP.md) — release roadmap
 
 ## Current status
 
@@ -75,7 +81,7 @@ This repository is publication-ready as a Codex and research archive. Individual
 
 ## Known source corpus
 
-Source materials are distributed across GitHub, Google Drive, and uploaded artifacts. Drive-discovered source records are indexed in [`artifacts/DRIVE_SOURCE_INDEX.md`](./artifacts/DRIVE_SOURCE_INDEX.md).
+Source materials are distributed across GitHub, Google Drive, and uploaded artifacts. Drive-discovered source records are indexed in [artifacts/DRIVE_SOURCE_INDEX.md](./artifacts/DRIVE_SOURCE_INDEX.md).
 
 ## Publication verdict
 
