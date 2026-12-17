@@ -8,6 +8,7 @@ It began as a symbolic handshake seed: Indra's Net, golden-angle geometry, 432 H
 
 - [Founder Attribution & Human–AI Workflow](./docs/FOUNDER_ATTRIBUTION_AND_HUMAN_AI_WORKFLOW.md) — identifies Dennis M. Christie as human originator and project director, defines contribution-level attribution, and records the build-in-public evidence rules.
 - [Independent Hostile Review — 2026-12-16](./docs/INDEPENDENT_HOSTILE_REVIEW_2026-12-16.md) — preserves Grok's conditional-pass review and explicitly records reconciliation issues and unresolved evidence.
+- [Gemini Reconciliation & C01–C19 Claim Register — 2026-12-16](./docs/GEMINI_RECONCILIATION_AND_CLAIM_REGISTER_2026-12-16.md) — preserves the supplied Gemini audit packet as a dated snapshot, reconciles known contradictions, and lists evidence still required.
 
 ## Mathematics archive — open review
 
