@@ -16,7 +16,7 @@ The reviewer also identified stale status, missing primary evidence, and oversta
 | Claim | Reviewer verdict | Required treatment |
 |---|---|---|
 | Missouri LLC formation, Sep 2025 | KEEP | Link official Missouri Secretary of State record. |
-| Provisional application 63/892,035 | REPAIR | Publish redacted USPTO filing receipt before presenting filing date as independently documented. |
+| Provisional application [identifier redacted] | REPAIR | Publish redacted USPTO filing receipt before presenting filing date as independently documented. |
 | Ledger head seq 806 and hash | REPAIR | Publish complete raw export and independent replay output. |
 | 10 MCP tools | HOLD | Publish live schema dump and sample responses. |
 | ES256 A2A agent card | HOLD | Publish JWKS and signature-verification transcript. |

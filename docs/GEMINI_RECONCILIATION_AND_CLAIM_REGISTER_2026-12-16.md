@@ -16,7 +16,7 @@ Use the distinctions **OBSERVED / TESTED / REPRODUCED / ESTABLISHED / HYPOTHESIS
 | ID | Claim as reported | Publication treatment |
 |---|---|---|
 | C01 | ASIN-HHC LLC formed in Missouri, Sep 2025 | REPAIR: link the official Secretary of State record before treating formation details as independently documented. |
-| C02 | Provisional application 63/892,035 filed on or before 2025-10-02 | REPAIR: retain the claim as reported; add a redacted USPTO filing receipt before asserting independently documented filing date or scope. |
+| C02 | Provisional application [identifier redacted] filed on or before 2025-10-02 | REPAIR: retain the claim as reported; add a redacted USPTO filing receipt before asserting independently documented filing date or scope. |
 | C03 | Ledger head seq 806; count 806; hash `03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521` | REPAIR: packet reports a live check; full raw export and independent replay are still required. |
 | C04 | `corpus-index.json` lists ten hash-pinned artifacts; `AGENTS.md` unpinned | KEEP as packet-reported inventory; pin/version `AGENTS.md` and preserve the exact source snapshot. |
 | C05 | Ten MCP tools under `org.asin-hhc/verify@1.0.0` | HOLD: publish live schema invocation and representative request/response receipts. |
@@ -40,7 +40,7 @@ Use the distinctions **OBSERVED / TESTED / REPRODUCED / ESTABLISHED / HYPOTHESIS
 The Gemini packet also reported:
 - One settled ledger item, zero commercial sales, QUEST-004 at 49/50, JOIN-001 at 0/100.
 - A2A/ES256 work and ten MCP tools, with no invocation or verification transcript attached to the packet.
-- CP8 chronology references: LLC formation (Sep 2025); provisional filing 63/892,035 (reported by 2025-10-02); `ace_cp8_codex.html` / C0011 (Sep–Oct 2025); STF1 (Nov 2025); CP8_CODEX_PHI_004 v2.2.0 (2026-06-27); Gridwright (Aug 2026); Happy Hippie outreach (Nov 2026); Holbrook PR #68 and asinmcp PR #10 (Dec 2026).
+- CP8 chronology references: LLC formation (Sep 2025); provisional filing [identifier redacted] (reported by 2025-10-02); `ace_cp8_codex.html` / C0011 (Sep–Oct 2025); STF1 (Nov 2025); CP8_CODEX_PHI_004 v2.2.0 (2026-06-27); Gridwright (Aug 2026); Happy Hippie outreach (Nov 2026); Holbrook PR #68 and asinmcp PR #10 (Dec 2026).
 - IETF/WIMSE mapping references, including `draft-ietf-wimse-aims-01` dated 2026-11-02 and an expiry date reported as 2027-05-06. These are draft/status references, not evidence of IETF endorsement, compliance, adoption, or RFC publication.
 - Receipt JSON v1/v2 and `verify_receipt.py` were reported as deterministic canonical-JSON/SHA-256 work; publish source, vectors, and logs for independent reproduction.
 - A seven-field CP8 authorization event had not yet been independently replayed by an outside engineer.
